@@ -1,1 +1,19 @@
-{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"applaunchflow","version":"1.0.0","author":{"name":"AppLaunchFlow"},"description":"Prepare localized store screenshots and review listing copy in AppLaunchFlow.","keywords":["AppLaunchFlow","ASO","store screenshots","App Store Connect","Google Play listing"]}
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "applaunchflow",
+  "version": "1.0.0",
+  "author": {
+    "name": "AppLaunchFlow",
+    "email": "support@applaunchflow.com",
+    "url": "https://www.applaunchflow.com"
+  },
+  "description": "Prepare localized store screenshots and review listing copy in AppLaunchFlow.",
+  "keywords": [
+    "AppLaunchFlow",
+    "ASO",
+    "store screenshots",
+    "App Store Connect",
+    "Google Play listing"
+  ],
+  "license": "MIT"
+}
